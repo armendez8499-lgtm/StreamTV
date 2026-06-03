@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0A0A0F</color>
+    <color name="bg_dark_secondary">#12121A</color>
+    <color name="card_bg">#1C1C26</color>
+    <color name="card_bg_hover">#24243A</color>
+    <color name="accent_blue">#0A84FF</color>
+    <color name="accent_blue_dark">#0060CC</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="white_50">#80FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="error_red">#FF453A</color>
+    <color name="badge_live">#FF3B30</color>
+    <color name="tab_selected">#FFFFFF</color>
+    <color name="tab_unselected">#99FFFFFF</color>
+    <color name="category_selected_bg">#FFFFFF</color>
+    <color name="category_selected_text">#000000</color>
+    <color name="category_unselected_bg">#2A2A3A</color>
+    <color name="category_unselected_text">#CCFFFFFF</color>
+</resources>

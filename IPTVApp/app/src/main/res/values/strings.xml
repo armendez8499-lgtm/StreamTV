@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stream</string>
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="username_hint">Usuario</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="btn_login">Entrar</string>
+    <string name="error_empty_username">Ingresa tu usuario</string>
+    <string name="error_empty_password">Ingresa tu contraseña</string>
+    <string name="tab_live">En Vivo</string>
+    <string name="tab_movies">Películas</string>
+    <string name="tab_series">Series</string>
+    <string name="btn_play">Reproducir</string>
+    <string name="btn_back">Volver</string>
+    <string name="audio_track">Audio</string>
+    <string name="subtitles">Subtítulos</string>
+    <string name="no_subtitles">Sin subtítulos</string>
+    <string name="loading">Cargando…</string>
+    <string name="all_categories">Todos</string>
+</resources>
